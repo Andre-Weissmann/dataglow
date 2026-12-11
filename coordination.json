@@ -1,7 +1,7 @@
 {
   "kind": "dataglow-federated-coordination",
   "version": 1,
-  "rotatedAt": 1796886572483,
+  "rotatedAt": 1796947201917,
   "ttlMs": 300000,
   "peers": [],
   "relay": []
